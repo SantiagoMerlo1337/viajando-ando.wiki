@@ -1,7 +1,4 @@
-# **ENTREGA 0**
-
 ## Revisión previa
-
 Grupo 1:
 Positivo: Es una buena idea para rescatar a los perros de la calle ya que mucha gente está pendiente a las redes para ayudar en estos casos.
 Negativo: Alguna persona podría usarlo negativamente para robar perros y pedir recompensa.

@@ -15,7 +15,7 @@ Lo que se pretende lograr con este sitio web es que las personas logren concreta
 La motivación principal es facilitar para que las personas hagan viajes largos y que ambas partes salgan beneficiadas al viajar en un transporte privado, en menos tiempo y quizás a precio menor o igual que en uno público.
 
 ## Alternativas existentes
-Como primera alternativa tenemos a “**WhatsApp**”, en el que existen grupos de gente que suele ir hacia el mismo destino.
+### Como primera alternativa tenemos a “**WhatsApp**”, en el que existen grupos de gente que suele ir hacia el mismo destino.
 
 Ventajas: 
 * Es una aplicación que suelen tener todas las personas en su celular.
@@ -28,7 +28,7 @@ Desventajas:
 * No hay algún algoritmo o sugerencia de personas con el mismo interés de origen/destino.
 * El grupo debe estar categorizado por el mismo origen y destino, ya que si esto no es así habría un caos de mensajes preguntando sobre orígenes y destinos diferentes al de tu interés. Y si está categorizado y tenes distintos intereses de viajes tendrías varios grupos distintos y esto molestaría a notificaciones y mensajes.
 
-Como segunda alternativa, tenemos a la red social “**Facebook**”, que de forma similar a la anterior, podemos contar con los grupos.
+### Como segunda alternativa, tenemos a la red social “**Facebook**”, que de forma similar a la anterior, podemos contar con los grupos.
 
 Ventajas:
 * Suele haber mucha información acerca de las personas con las que vamos a viajar.
@@ -40,7 +40,7 @@ Desventajas:
 * Existe la necesidad de crear un perfil nuevo.
 * El objetivo principal de la aplicación no está centrado en “viajar”.
 
-Como tercera alternativa, tenemos ”**Instagram**”, en la cual los jóvenes que suelen viajar a otros destinos, publican en sus historias manifestando su inquietud.
+### Como tercera alternativa, tenemos ”**Instagram**”, en la cual los jóvenes que suelen viajar a otros destinos, publican en sus historias manifestando su inquietud.
 
 Ventajas:
 * La mayoría de personas que utilizan este medio son estudiantes que se están trasladando continuamente.

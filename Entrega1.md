@@ -1,5 +1,7 @@
 Es un sitio web que te permite conectar con gente que esté dispuesta a viajar de un origen a un destino específico.
-Consistiría en canales categorizados por un origen y destino en específicos, donde cada persona se uniría a uno de ellos según su interés de viaje. En cada canal se encontrarán eventos de viajes publicados únicamente por los conductores, que especificarán detalles del viaje tales como: fecha, hora, origen, destino, precio, capacidad del vehículo disponible, comentarios del viaje, etc.
+
+Consistiría en canales categorizados por un origen y destino en específicos, donde cada persona se uniría a uno de ellos según su interés de viaje.
+En cada canal se encontrarán eventos de viajes publicados únicamente por los conductores, que especificarán detalles del viaje tales como: fecha, hora, origen, destino, precio, capacidad del vehículo disponible, comentarios del viaje, etc.
 
 El pasajero puede solicitar unirse al viaje y abrir un chat con el conductor del mismo para terminar de confirmar su asistencia a dicho viaje.
 Los conductores y pasajeros tendrían su perfil con críticas tanto positivas y negativas, donde se vería reflejado con estrellas (se califica su puntualidad, amabilidad, conducción, etc) y reseñas escritas.

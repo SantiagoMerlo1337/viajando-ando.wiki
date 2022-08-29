@@ -1,3 +1,4 @@
+## Justificación del Proyecto
 Es un sitio web que te permite conectar con gente que esté dispuesta a viajar de un origen a un destino específico.
 
 Consistiría en canales categorizados por un origen y destino en específicos, donde cada persona se uniría a uno de ellos según su interés de viaje.

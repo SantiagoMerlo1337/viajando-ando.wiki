@@ -53,8 +53,9 @@ Desventajas:
 * En el caso de tener un perfil privado, no sea seguidor o no esté dentro del círculo cercano, no se enterará que precisas viajar a cierto destino. Quizás esa persona viaja y no salen beneficiadas ninguna de las dos partes.
 
 ## Clases de usuario
-Usuario conductor: Es una persona que va a crear un evento para ofrecer traslado a las demás personas y chatear con sus futuros pasajeros. De esta manera abaratar costos de traslado.
-Usuario pasajero: Es una persona que necesita trasladarse desde un origen hacia un destino en determinado momento, va a buscar en el sitio web si hay algún conductor con lugares disponibles, comunicarse para coordinar y confirmar su asistencia.
+**Usuario conductor**: Es una persona que va a crear un evento para ofrecer traslado a las demás personas y chatear con sus futuros pasajeros. De esta manera abaratar costos de traslado.
+
+**Usuario pasajero**: Es una persona que necesita trasladarse desde un origen hacia un destino en determinado momento, va a buscar en el sitio web si hay algún conductor con lugares disponibles, comunicarse para coordinar y confirmar su asistencia.
 
 ## Perfiles de usuario
 Marcos, 42 años, empleado.

@@ -15,38 +15,45 @@ Lo que se pretende lograr con este sitio web es que las personas logren concreta
 La motivación principal es facilitar para que las personas hagan viajes largos y que ambas partes salgan beneficiadas al viajar en un transporte privado, en menos tiempo y quizás a precio menor o igual que en uno público.
 
 ## Alternativas existentes
-Como primera alternativa tenemos a “Whatsapp”, en el que existen grupos de gente que suele ir hacia el mismo destino. 
-Ventajas: Es una aplicación que suelen tener todas las personas en su celular.
-No hay necesidad de crear ningún perfil nuevo.
-Es accesible sin necesidad de tener datos móviles en el teléfono.
-Desventajas:
-Si en el grupo hay muchos mensajes, no se distinguen cuáles son los mensajes que realmente le importan al usuario y los triviales.
-Es muy personal.
-No hay algún algoritmo o sugerencia de personas con el mismo interés de origen/destino.
-El grupo debe estar categorizado por el mismo origen y destino, ya que si esto no es así habría un caos de mensajes preguntando sobre orígenes y destinos diferentes al de tu interés. Y si está categorizado y tenes distintos intereses de viajes tendrías varios grupos distintos y esto molestaría a notificaciones y mensajes.
+Como primera alternativa tenemos a “**WhatsApp**”, en el que existen grupos de gente que suele ir hacia el mismo destino.
 
-Como segunda alternativa, tenemos a la red social “Facebook”, que de forma similar a la anterior, podemos contar con los grupos.
-Ventajas:
-Suele haber mucha información acerca de las personas con las que vamos a viajar.
-Los grupos pueden crearse según los mismos intereses. En este caso, hacia el mismo destino.
-Se puede coordinar y realizar eventos en los cuales las personas pueden mostrar si van a asistir o no. En este caso podrían crear un evento para realizar un viaje a tal destino en tantos días. 
-Desventajas:
-Pueden existir muchos perfiles falsos.
-Existe la necesidad de crear un perfil nuevo.
-El objetivo principal de la aplicación no está centrado en “viajar”.
+Ventajas: 
+* Es una aplicación que suelen tener todas las personas en su celular.
+* No hay necesidad de crear ningún perfil nuevo.
+* Es accesible sin necesidad de tener datos móviles en el teléfono.
 
-Como tercera alternativa, tenemos ”Instagram”, en la cual los jóvenes que suelen viajar a otros destinos, publican en sus historias manifestando su inquietud.
-Ventajas:
-La mayoría de personas que utilizan este medio son estudiantes que se están trasladando continuamente.
-Probablemente la persona que va a trasladarte es un seguidor o del mismo círculo.
-Podes llegar a muchas personas con una historia. Las personas pasan mucho tiempo viendo esta red.
 Desventajas:
-Se muestra una historia que puede no interesar a los seguidores.
-Hay mucha gente que a las “historias” las pasa por alto y no se concreta el viaje.
-En el caso de tener un perfil privado, no sea seguidor o no esté dentro del círculo cercano, no se enterará que precisas viajar a cierto destino. Quizás esa persona viaja y no salen beneficiadas ninguna de las dos partes.
+* Si en el grupo hay muchos mensajes, no se distinguen cuáles son los mensajes que realmente le importan al usuario y los triviales.
+* Es muy personal.
+* No hay algún algoritmo o sugerencia de personas con el mismo interés de origen/destino.
+* El grupo debe estar categorizado por el mismo origen y destino, ya que si esto no es así habría un caos de mensajes preguntando sobre orígenes y destinos diferentes al de tu interés. Y si está categorizado y tenes distintos intereses de viajes tendrías varios grupos distintos y esto molestaría a notificaciones y mensajes.
+
+Como segunda alternativa, tenemos a la red social “**Facebook**”, que de forma similar a la anterior, podemos contar con los grupos.
+
+Ventajas:
+* Suele haber mucha información acerca de las personas con las que vamos a viajar.
+* Los grupos pueden crearse según los mismos intereses. En este caso, hacia el mismo destino.
+* Se puede coordinar y realizar eventos en los cuales las personas pueden mostrar si van a asistir o no. En este caso podrían crear un evento para realizar un viaje a tal destino en tantos días. 
+
+Desventajas:
+* Pueden existir muchos perfiles falsos.
+* Existe la necesidad de crear un perfil nuevo.
+* El objetivo principal de la aplicación no está centrado en “viajar”.
+
+Como tercera alternativa, tenemos ”**Instagram**”, en la cual los jóvenes que suelen viajar a otros destinos, publican en sus historias manifestando su inquietud.
+
+Ventajas:
+* La mayoría de personas que utilizan este medio son estudiantes que se están trasladando continuamente.
+* Probablemente la persona que va a trasladarte es un seguidor o del mismo círculo.
+* Podes llegar a muchas personas con una historia. Las personas pasan mucho tiempo viendo esta red.
+
+Desventajas:
+* Se muestra una historia que puede no interesar a los seguidores.
+* Hay mucha gente que a las “historias” las pasa por alto y no se concreta el viaje.
+* En el caso de tener un perfil privado, no sea seguidor o no esté dentro del círculo cercano, no se enterará que precisas viajar a cierto destino. Quizás esa persona viaja y no salen beneficiadas ninguna de las dos partes.
 
 ## Clases de usuario
-Usuario conductor: Es una persona que va a crear un evento para ofrecer traslado a las demás personas y chatear con sus futuros pasajeros. De esta manera abaratar costos de traslado. 
+Usuario conductor: Es una persona que va a crear un evento para ofrecer traslado a las demás personas y chatear con sus futuros pasajeros. De esta manera abaratar costos de traslado.
 Usuario pasajero: Es una persona que necesita trasladarse desde un origen hacia un destino en determinado momento, va a buscar en el sitio web si hay algún conductor con lugares disponibles, comunicarse para coordinar y confirmar su asistencia.
 
 ## Perfiles de usuario

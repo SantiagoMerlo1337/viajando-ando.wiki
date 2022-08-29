@@ -69,7 +69,7 @@ Se encuentra estudiando “Medicina” en Córdoba y busca habitualmente compañ
 
 Lucas, 38 años, kiosquero.
 Utiliza una pc y su celular.
-Por un problema de salud, necesita trasladarse hacia Buenos Aires cada tres meses, por lo que busca alguna movilidad para poder reducir costos y hacer más llevaderos los viajes.
+Por un problema de salud, necesita trasladarse hacia Buenos Aires cada tres meses en su auto, por lo que busca gente con el mismo destino en común para poder ahorrar dinero en cada viaje.
 
 ## Escenarios de uso
 Un pasajero, que es estudiante en Córdoba y vive en Rafaela, tiene la necesidad de viajar hacia su ciudad los fines de semana, una vez que termina su cursado para visitar a su familia. Ingresa al sitio y se fija en los eventos disponibles de las personas que van a realizar este trayecto en ese día determinado. Una vez elegido el conductor, se pondrá en contacto con el mismo mediante el chat.

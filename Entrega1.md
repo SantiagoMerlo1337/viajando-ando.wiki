@@ -77,7 +77,7 @@ Desventajas:
 
 **Usuario pasajero**: Es una persona que necesita trasladarse desde un origen hacia un destino en determinado momento, va a buscar en el sitio web si hay algún conductor con lugares disponibles, comunicarse para coordinar y confirmar su asistencia.
 
-**Administrador**: Es una persona sin una especialización técnica, encargada de dar mantenimiento al contenido de la aplicación web, banneando a ciertos usuarios que generen contenido spam/falso, que pueda llegar a perjudicar a la comunidad. También, puede encargarse de eliminar eventos que por ciertos motivos no hayan sido borrados o mal cargados (por ejemplo, algún evento viejo que ya concurrió).
+**Administrador**: Es una persona sin una especialización técnica, encargada de dar mantenimiento al contenido de la aplicación web, baneando a ciertos usuarios que generen contenido spam/falso, que pueda llegar a perjudicar a la comunidad. También, puede encargarse de eliminar eventos por ciertos motivos.
 
 ## Perfiles de usuario
 Marcos, 42 años, empleado.
@@ -100,4 +100,4 @@ Un pasajero, que es estudiante en Córdoba y vive en Rafaela, tiene la necesidad
 
 Un conductor que se está realizando estudios en Rosario pero es oriundo de Rafaela necesita abaratar costos de transporte. Se maneja en su vehículo particular porque los horarios de los colectivos no coinciden con los turnos. Crea un usuario en "Viajando Ando" rellenando su perfil, añade a favoritos sus dos localizaciones de interés y crea un evento (clickeando "Crear viaje") en el sitio especificando todos los detalles (tales como: capacidad, cantidad de equipaje aceptable, fecha de partida, etc.) así si otra persona precisa trasladarse lo contacta y posteriormente coordinan.
 
-Un pasajero, necesita ir a Buenos Aires ya que va a pasar unos días para conocer la ciudad. Quiere averiguar los precios para analizar si le conviene ir en colectivo o en algún auto particular. Ingresa al sitio, selecciona el origen y destino y al ver las opciones compara que es más conveniente con respecto al transporte. 
+Un pasajero, necesita ir a Buenos Aires ya que va a pasar unos días para conocer la ciudad. Ingresa al sitio, selecciona el origen y destino y al ver las opciones (filtrando por fechas y puntuación de conductores) compara que es más conveniente con respecto al transporte. 

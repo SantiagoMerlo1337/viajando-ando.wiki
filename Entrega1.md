@@ -60,21 +60,24 @@ Desventajas:
 * En el caso de tener un perfil privado, no sea seguidor o no esté dentro del círculo cercano, no se enterará que precisas viajar a cierto destino. Quizás esa persona viaja y no salen beneficiadas ninguna de las dos partes.
 
 ### Una conversación
-Como cuarta alternativa, de característica offline, una simple conversación de amigos con mismos intereses de viaje puede terminar en una solución al problema!
+Como cuarta alternativa (característica offline), una simple conversación de amigos con mismos intereses de viaje puede terminar en una solución al problema.
 
 Ventajas:
-No necesitas descargarte ninguna aplicación.
-Buena confianza al viajar con gente conocida.
-
+* No necesitas descargarte ninguna aplicación.
+* Buena confianza al viajar con gente conocida.
+* Mejor disposición a la hora de coordinar el viaje.
 
 Desventajas:
-Necesitas que justo tus amigos tengan los mismos intereses.
-
+* Necesitas que tus amigos tengan los mismos intereses en cuanto a destino.
+* Necesitas que al menos un amigo cuente con el vehículo y licencia para viajar.
+* Coincidir en cuanto a fecha y horario, ya que cada uno podría tener que cumplir distintas horas de trabajo/cursado.
 
 ## Clases de usuario
 **Usuario conductor**: Es una persona que va a crear un evento para ofrecer traslado a las demás personas y chatear con sus futuros pasajeros. De esta manera abaratar costos de traslado.
 
 **Usuario pasajero**: Es una persona que necesita trasladarse desde un origen hacia un destino en determinado momento, va a buscar en el sitio web si hay algún conductor con lugares disponibles, comunicarse para coordinar y confirmar su asistencia.
+
+**Administrador**: Es una persona sin una especialización técnica, encargada de dar mantenimiento al contenido de la aplicación web, banneando a ciertos usuarios que generen contenido spam/falso, que pueda llegar a perjudicar a la comunidad. También, puede encargarse de eliminar eventos que por ciertos motivos no hayan sido borrados o mal cargados (por ejemplo, algún evento viejo que ya concurrió).
 
 ## Perfiles de usuario
 Marcos, 42 años, empleado.
@@ -93,8 +96,8 @@ Por un problema de salud, necesita trasladarse hacia Buenos Aires cada tres mese
 Tiene conocimientos de computación insuficientes, accede al sitio únicamente desde su celular.
 
 ## Escenarios de uso
-Un pasajero, que es estudiante en Córdoba y vive en Rafaela, tiene la necesidad de viajar hacia su ciudad los fines de semana, una vez que termina su cursado para visitar a su familia. Ingresa al sitio, ingresa el destino y origen para filtrar, y se fija en una listas los eventos disponibles de las personas que van a realizar este trayecto en ese día determinado. Una vez elegido el conductor con mejor reseñas (filtrado por puntación y entre fechas que le interese), se pondrá en contacto con el mismo clickeando en "Me interesa unirme" y abriendo el chat.
+Un pasajero, que es estudiante en Córdoba y vive en Rafaela, tiene la necesidad de viajar hacia su ciudad los fines de semana, una vez que termina su cursado para visitar a su familia. Ingresa al sitio, ingresa el destino y origen para filtrar, y se fija en una lista los eventos disponibles de las personas que van a realizar este trayecto en ese día determinado. Una vez elegido el conductor con mejor reseñas (filtrado por puntación y entre fechas que sean de interés), se pondrá en contacto con el mismo clickeando "Me interesa unirme" y abriendo el chat.
 
-Un conductor que se está realizando estudios en Rosario pero es oriundo de Rafaela necesita abaratar costos de transporte. Se maneja en su vehículo particular porque los horarios de los colectivos no coinciden con los turnos. Crea un usuario en "Viajando Ando" rellenando su perfil, añade a favoritos sus dos localizaciones de interés y crea un evento en el sitio especificando todos los detalles (tales como: capacidad, cantidad de equipaje aceptable, fecha de partida, etc.) así si otra persona precisa trasladarse lo contacta y posteriormente coordinan.
+Un conductor que se está realizando estudios en Rosario pero es oriundo de Rafaela necesita abaratar costos de transporte. Se maneja en su vehículo particular porque los horarios de los colectivos no coinciden con los turnos. Crea un usuario en "Viajando Ando" rellenando su perfil, añade a favoritos sus dos localizaciones de interés y crea un evento (clickeando "Crear viaje") en el sitio especificando todos los detalles (tales como: capacidad, cantidad de equipaje aceptable, fecha de partida, etc.) así si otra persona precisa trasladarse lo contacta y posteriormente coordinan.
 
 Un pasajero, necesita ir a Buenos Aires ya que va a pasar unos días para conocer la ciudad. Quiere averiguar los precios para analizar si le conviene ir en colectivo o en algún auto particular. Ingresa al sitio, selecciona el origen y destino y al ver las opciones compara que es más conveniente con respecto al transporte. 

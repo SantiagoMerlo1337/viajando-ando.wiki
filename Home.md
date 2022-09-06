@@ -1,5 +1,5 @@
 ## Trabajo práctico de Ingeniería Web.
 # **ViajandoAndo**
 * Manero, Facundo
-* Merlo, Sabena
+* Merlo, Santiago
 * Sabena, Juana

@@ -77,7 +77,7 @@ Como quinta alternativa (característica offline), un mensaje o llamada a un rem
 
 Ventajas:
 * Ya conoces al conductor, debido a que es un remisero de confianza.
-* No necesitas descargarte ninguna aplicación
+* No necesitas descargarte ninguna aplicación.
 * Se puede acordar un horario.
 
 Desventajas:
@@ -94,12 +94,12 @@ Ventajas:
 * Los horarios pueden acordarse si cursan las mismas materias.
 
 Desventajas:
-* Puede que ninguno tenga carnet y por lo tanto tengan que buscar horarios de colectivos disponibles (los cuales pueden tener horarios muy lejanos a la hora de la clase).
+* Puede que ninguno tenga licencia de conducir y por lo tanto tengan que buscar horarios de colectivos disponibles (los cuales pueden tener horarios muy lejanos a la hora de la clase).
 * Todos cursan distintas materias y por lo tanto distintos horarios.
-* Hay un solo auto disponible y son más los estudiantes que necesitan viajar, que la capacidad del vehículo.
+* Hay un solo vehículo disponible y son más los estudiantes que necesitan viajar, que la capacidad del mismo.
 
 ### Colectivos - Terminal de ómnibus
-Como séptima alternativa (característica offline), tenemos a los colectivos para poder viajar.
+Como séptima alternativa (característica offline), tenemos a los colectivos.
 
 Ventajas:
 * No necesitas descargarte ninguna aplicación.

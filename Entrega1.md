@@ -73,7 +73,7 @@ Desventajas:
 * Coincidir en cuanto a fecha y horario, ya que cada uno podría tener que cumplir distintas horas de trabajo/cursado.
 
 ### Remis de confianza
-Como quinta alternativa (característica offline), un mensaje o llamada a un remisero de confianza para consultar si tiene disponibilidad para viajar puede ser or.
+Como quinta alternativa (característica offline), un mensaje o llamada a un remisero de confianza para consultar si tiene disponibilidad para viajar.
 
 Ventajas:
 * Ya conoces al conductor, debido a que es un remisero de confianza.

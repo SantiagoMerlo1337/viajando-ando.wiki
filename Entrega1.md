@@ -60,7 +60,7 @@ Desventajas:
 * En el caso de tener un perfil privado, no sea seguidor o no esté dentro del círculo cercano, no se enterará que precisas viajar a cierto destino. Quizás esa persona viaja y no salen beneficiadas ninguna de las dos partes.
 
 ### Una conversación entre amigos
-Como cuarta alternativa (característica offline), una simple conversación de amigos con mismos intereses de viaje puede terminar en una solución al problema.
+Como cuarta alternativa (característica offline), una simple conversación de amigos con los mismos intereses de viaje puede terminar en una solución al problema.
 
 Ventajas:
 * No necesitas descargarte ninguna aplicación.

@@ -59,7 +59,7 @@ Desventajas:
 * Hay mucha gente que a las “historias” las pasa por alto y no se concreta el viaje.
 * En el caso de tener un perfil privado, no sea seguidor o no esté dentro del círculo cercano, no se enterará que precisas viajar a cierto destino. Quizás esa persona viaja y no salen beneficiadas ninguna de las dos partes.
 
-### Una conversación
+### Una conversación entre amigos
 Como cuarta alternativa (característica offline), una simple conversación de amigos con mismos intereses de viaje puede terminar en una solución al problema.
 
 Ventajas:
@@ -71,6 +71,45 @@ Desventajas:
 * Necesitas que tus amigos tengan los mismos intereses en cuanto a destino.
 * Necesitas que al menos un amigo cuente con el vehículo y licencia para viajar.
 * Coincidir en cuanto a fecha y horario, ya que cada uno podría tener que cumplir distintas horas de trabajo/cursado.
+
+### Remis de confianza
+Como quinta alternativa (característica offline), un mensaje a un remisero de confianza para consultar si tiene disponibilidad para viajar.
+
+Ventajas:
+* Ya conoces al conductor, debido a que es un remisero de confianza.
+* No necesitas descargarte ninguna aplicación
+* Se puede acordar un horario.
+
+Desventajas:
+* Se necesita que el remis tenga la disponibilidad para poder viajar.
+* Si se viaja solo, no se pueden dividir los gastos.
+* En general, suele ser más costoso que otros medios de transporte.
+
+### Compañeros de facultad que cursan en otra ciudad
+Como sexta alternativa (característica offline), los alumnos de UCSE que no son de Rafaela, necesitan ponerse de acuerdo para poder ir a cursar.
+
+Ventajas:
+* Ya se conoce al conductor y a los compañeros de viaje.
+* Se pueden dividir los gastos.
+* Los horarios pueden acordarse si cursan las mismas materias.
+
+Desventajas:
+* Puede que ninguno tenga carnet y por lo tanto tengan que buscar horarios de colectivos disponibles (los cuales pueden tener horarios muy lejanos a la hora de la clase).
+* Todos cursan distintas materias y por lo tanto distintos horarios.
+* Hay un solo auto disponible y son más los estudiantes que necesitan viajar, que la capacidad del vehículo.
+
+### Colectivos - Terminal de ómnibus
+Como séptima alternativa (característica offline), tenemos a los colectivos para poder viajar.
+
+Ventajas:
+* No necesitas descargarte ninguna aplicación.
+* Es más económico que transportarse en algún vehículo particular o remis.
+* Existen variedad de horarios disponibles.
+
+Desventajas:
+* Hay horarios específicos de salida, que quizás no coinciden con los necesarios.
+* Hay que ir hasta la terminal a sacar el pasaje.
+* Para ciertos viajes, solo hay disponibles aquellos colectivos que frenan en todos los pueblos, lo que hace que el viaje se demore y sea tedioso.
 
 ## Clases de usuario
 **Usuario conductor**: Es una persona que va a crear un evento para ofrecer traslado a las demás personas y chatear con sus futuros pasajeros. De esta manera abaratar costos de traslado.

@@ -1,5 +1,5 @@
 ## Flujo de estados del contenido
-![image](https://user-images.githubusercontent.com/86015292/188773582-78582f4a-ee5c-41b6-b0b9-485bfe8b4ff3.png)
+![image](https://user-images.githubusercontent.com/86015292/194965122-335d9996-32a1-41e1-913f-65c83612693c.png)
 
 ## Flujo de páginas
 ![image](https://user-images.githubusercontent.com/86015292/188775799-7914c6bc-88ed-4ee9-a9ac-33a5933f684f.png)

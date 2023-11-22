@@ -16,9 +16,19 @@ Lo que se pretende lograr con este sitio web es que las personas logren concreta
 
 La motivación principal es facilitar para que las personas hagan viajes largos y que ambas partes salgan beneficiadas al viajar en un transporte privado, en menos tiempo y quizás a precio menor o igual que en uno público.
 
-![Crear un viaje](https://s5.gifyu.com/images/SRWLC.gif)
+## El sitio en funcionamiento
 
-[Funcionamiento del sitio.](https://docs.google.com/presentation/d/19bJWTFmO-30oBexJOCwVcHV7f_l7ZAhrB-SaVbWrKF0/edit?usp=sharing)
+### Carga de viaje (siendo conductor)
+![Carga de viaje](https://s5.gifyu.com/images/SRWLC.gif)
+
+### Solicitar unirse un viaje (siendo pasajero)
+![Solicitar unirse un viaje](https://s5.gifyu.com/images/SRWLU.gif)
+
+### Verificar solicitud (siendo conductor)
+![Verificar solicitud](https://s5.gifyu.com/images/SRWLF.gif)
+
+### Revisar solicitud (siendo pasajero)
+![Revisar solicitud](https://s5.gifyu.com/images/SRWL0.gif)
 
 ## Integrantes
 * Manero, Facundo

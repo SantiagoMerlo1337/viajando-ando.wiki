@@ -1,4 +1,4 @@
-__Trabajo práctico de Ingeniería Web.
+__ Trabajo práctico de Ingeniería Web.
 # **ViajandoAndo**
 App web de carpooling realizada con Django Python.
 
